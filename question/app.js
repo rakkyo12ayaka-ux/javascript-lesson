@@ -149,3 +149,58 @@ console.log("5を3で割った余りは" + remainder(5, 3) + "です。");
 // console.log(x);
 
 // スコープにより、関数内で定義した変数は関数内でしか参照できないため。
+
+// Q1 標準組み込みオブジェクト
+// 標準組み込みオブジェクト Math を使用し、0 ~ 9 のランダムな整数をコンソールに出力してください。
+let random = Math.floor(Math.random() * 10);
+console.log(random);
+
+// Q2 コールバック関数
+// 関数 setTimeout を使用し、3 秒後に以下のようにコンソールに出力してください。
+
+// Hello World!
+setTimeout(function(){
+  console.log("Hello World!");
+}, 3000);
+
+// Q3 if
+// 変数 num に 任意の数値を代入し、下記条件のもと文字列をコンソールに出し分ける処理を作成してください。
+
+// 条件
+// num が 0 より大きければnum is greater than 0
+// num が 0 より小さければnum is less than 0
+// num が 0 であればnum is 0
+let num = 4;
+if(num > 0){
+  console.log("num is greater than 0");
+}else if(num < 0){
+  console.log("num is less than 0");
+}else if(num === 0){
+  console.log("num is 0");
+}
+
+// Q4 for
+// 変数 numbers に空の配列を代入した後、0 ~ 99 までの数字を変数 numbers に全て追加し、値が追加された状態の変数 numbers をコンソールに出力してください
+let numbers = [];
+for(let i = 0; i < 100; i++){
+  console.log(i);
+}
+
+// Q5 for × if
+// 以下の変数 mixed から 要素を一つずつ取り出し、下記条件のもと文字列をコンソールに出し分ける処理を作成してください。
+
+let mixed = [4, '2', 5, '8', '9', 0, 1];
+
+// 条件
+// Number であり偶数の時は even
+// Number であり奇数の時は odd
+// Number 以外の時は not number
+for(let i = 0; i < mixed.length; i++){
+  if(typeof mixed[i] === "number" && mixed[i] % 2 === 0){
+    console.log("even");
+  }else if(typeof mixed[i] === "number" && mixed[i] % 2 === 1){
+    console.log("odd");
+  }else{
+    console.log("not number");
+  }
+}
